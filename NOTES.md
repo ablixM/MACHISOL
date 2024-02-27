@@ -2571,3 +2571,4 @@
 - 2024-02-27T11:57:40+00:00: Review responsive breakpoints
 - 2024-02-27T14:03:26+00:00: Update JS interaction notes
 - 2024-02-27T14:43:28+00:00: Update JS interaction notes
+- 2024-02-27T17:26:34+00:00: Document asset organization
