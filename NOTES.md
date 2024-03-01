@@ -323,3 +323,4 @@
 - 2024-02-29T20:07:30+00:00: Refine typography notes
 - 2024-02-29T20:16:07+00:00: Update JS interaction notes
 - 2024-03-01T12:00:48+00:00: Update project changelog
+- 2024-03-01T12:13:09+00:00: Document asset organization
