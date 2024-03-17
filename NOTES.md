@@ -2760,3 +2760,4 @@
 - 2024-03-17T21:58:18+00:00: Update CSS cleanup notes
 - 2024-03-17T22:24:32+00:00: Update CSS cleanup notes
 - 2024-03-17T22:32:06+00:00: Update JS interaction notes
+- 2024-03-17T22:39:20+00:00: Document asset organization
