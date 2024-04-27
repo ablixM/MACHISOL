@@ -639,3 +639,4 @@
 - 2024-04-27T10:59:46+00:00: Update CSS cleanup notes
 - 2024-04-27T12:07:42+00:00: Review responsive breakpoints
 - 2024-04-27T12:11:57+00:00: Review responsive breakpoints
+- 2024-04-27T14:08:25+00:00: Document asset organization
