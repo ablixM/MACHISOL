@@ -656,3 +656,4 @@
 - 2024-04-29T15:51:54+00:00: Update project changelog
 - 2024-04-29T18:59:31+00:00: Document asset organization
 - 2024-04-29T19:17:37+00:00: Document asset organization
+- 2024-05-01T09:53:36+00:00: Document asset organization
