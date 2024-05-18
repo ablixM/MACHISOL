@@ -3461,3 +3461,4 @@
 - 2024-05-18T17:07:54+00:00: Update JS interaction notes
 - 2024-05-18T17:09:14+00:00: Update JS interaction notes
 - 2024-05-18T17:20:26+00:00: Update UI polish checklist
+- 2024-05-18T20:53:03+00:00: Document asset organization
