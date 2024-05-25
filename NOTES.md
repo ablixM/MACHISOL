@@ -791,3 +791,4 @@
 - 2024-05-25T11:26:32+00:00: Update CSS cleanup notes
 - 2024-05-25T11:49:16+00:00: Update UI polish checklist
 - 2024-05-25T12:15:44+00:00: Update UI polish checklist
+- 2024-05-25T16:22:10+00:00: Check cross-browser compatibility notes
