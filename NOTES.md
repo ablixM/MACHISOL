@@ -3549,3 +3549,4 @@
 - 2024-05-26T16:00:59+00:00: Review responsive breakpoints
 - 2024-05-26T17:15:29+00:00: Update CSS cleanup notes
 - 2024-05-26T17:16:01+00:00: Update JS interaction notes
+- 2024-05-26T18:29:06+00:00: Document asset organization
