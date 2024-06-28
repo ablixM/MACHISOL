@@ -958,3 +958,4 @@
 - 2024-06-28T14:31:35+00:00: Review responsive breakpoints
 - 2024-06-28T14:44:36+00:00: Document asset organization
 - 2024-06-28T17:21:05+00:00: Update UI polish checklist
+- 2024-06-28T18:25:56+00:00: Update CSS cleanup notes
