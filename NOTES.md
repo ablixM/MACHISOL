@@ -986,3 +986,4 @@
 - 2024-07-05T10:48:48+00:00: Refine typography notes
 - 2024-07-05T12:27:03+00:00: Update JS interaction notes
 - 2024-07-05T14:38:01+00:00: Review responsive breakpoints
+- 2024-07-05T15:43:14+00:00: Document asset organization
