@@ -997,3 +997,4 @@
 - 2024-07-06T20:25:30+00:00: Update CSS cleanup notes
 - 2024-07-08T09:39:55+00:00: Review responsive breakpoints
 - 2024-07-08T11:00:06+00:00: Review responsive breakpoints
+- 2024-07-08T12:11:41+00:00: Document asset organization
