@@ -1312,3 +1312,4 @@
 - 2024-09-03T20:06:37+00:00: Update project changelog
 - 2024-09-04T11:37:40+00:00: Refine typography notes
 - 2024-09-04T11:44:49+00:00: Update CSS cleanup notes
+- 2024-09-04T11:56:29+00:00: Document asset organization
