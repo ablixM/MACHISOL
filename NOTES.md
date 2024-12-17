@@ -1865,3 +1865,4 @@
 - 2024-12-16T21:44:56+00:00: Update project changelog
 - 2024-12-17T12:31:13+00:00: Update project changelog
 - 2024-12-17T13:24:48+00:00: Refine typography notes
+- 2024-12-17T14:03:07+00:00: Document asset organization
