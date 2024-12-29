@@ -1933,3 +1933,4 @@
 - 2024-12-29T12:04:42+00:00: Update CSS cleanup notes
 - 2024-12-29T13:59:47+00:00: Refine typography notes
 - 2024-12-29T16:43:58+00:00: Update JS interaction notes
+- 2024-12-29T17:24:00+00:00: Document asset organization
